@@ -1,0 +1,27 @@
+2026-12-01 11:47:02,785 | INFO | Finished 0 files in 0.4 seconds
+2026-12-01 11:50:42,315 | INFO | Finished 0 files in 0.0 seconds
+2026-12-01 11:56:28,321 | INFO | Finished 0 files in 2.0 seconds
+2026-12-01 11:59:55,495 | INFO | Finished 0 files in 0.2 seconds
+2026-12-01 12:04:24,716 | INFO | Finished 0 files in 0.0 seconds
+2026-12-01 12:06:05,891 | INFO | Finished 0 files in 0.0 seconds
+2026-12-01 13:30:03,259  INFO  Converted akinyele.csv: 29 points
+2026-12-01 13:30:03,465  ERROR  Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-01 13:30:04,003  INFO  Converted ibadan_north.csv: 28 points
+2026-12-01 13:30:04,442  INFO  Converted ibadan_north_east.csv: 21 points
+2026-12-01 13:30:04,600  INFO  Converted ibadan_south_west.csv: 17 points
+2026-12-01 13:30:05,015  INFO  Converted ido.csv: 10 points
+2026-12-01 13:30:05,579  INFO  Finished 6 files in 289.1 seconds
+2026-12-01 13:32:24,980  INFO  Skipping akinyele.csv, output already exists
+2026-12-01 13:32:25,150  ERROR  Failed on egbeda.csv: missing columns: ['latitude', 'longitude']
+2026-12-01 13:32:25,151  INFO  Skipping ibadan_north.csv, output already exists
+2026-12-01 13:32:25,152  INFO  Skipping ibadan_north_east.csv, output already exists
+2026-12-01 13:32:25,153  INFO  Skipping ibadan_south_west.csv, output already exists
+2026-12-01 13:32:25,155  INFO  Skipping ido.csv, output already exists
+2026-12-01 13:32:25,597  INFO  Finished 6 files in 0.6 seconds
+2026-12-01 13:34:31,047  INFO  Skipping akinyele.csv, output already exists
+2026-12-01 13:34:31,071  ERROR  Failed on egbeda.csv: cannot access local variable 'table' where it is not associated with a value
+2026-12-01 13:34:31,073  INFO  Skipping ibadan_north.csv, output already exists
+2026-12-01 13:34:31,075  INFO  Skipping ibadan_north_east.csv, output already exists
+2026-12-01 13:34:31,076  INFO  Skipping ibadan_south_west.csv, output already exists
+2026-12-01 13:34:31,076  INFO  Skipping ido.csv, output already exists
+2026-12-01 13:34:31,094  INFO  Finished 6 files in 0.0 seconds

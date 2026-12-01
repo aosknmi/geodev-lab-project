@@ -1,0 +1,16 @@
+2026-12-01 13:59:44,861 - INFO - Starting batch reprojection.
+2026-12-01 13:59:54,554 - INFO - Created 2,391 records
+2026-12-01 13:59:54,708 - INFO - Successfully reprojected: Health_Facilities_Oyo_State.gpkg
+2026-12-01 13:59:55,369 - INFO - Created 2,391 records
+2026-12-01 13:59:55,467 - INFO - Successfully reprojected: Health_Facilities_Oyo_State_UTM31.gpkg
+2026-12-01 13:59:56,153 - INFO - Created 1 records
+2026-12-01 13:59:56,195 - INFO - Successfully reprojected: Oyo_State_Shp.gpkg
+2026-12-01 13:59:56,529 - INFO - Created 1 records
+2026-12-01 13:59:56,553 - INFO - Successfully reprojected: Oyo_State_Shp_UTM31.gpkg
+2026-12-01 13:59:56,728 - INFO - Created 41 records
+2026-12-01 13:59:56,778 - INFO - Successfully reprojected: facilities.gpkg
+2026-12-01 13:59:56,973 - INFO - Created 25 records
+2026-12-01 13:59:57,083 - INFO - Successfully reprojected: roads.gpkg
+2026-12-01 13:59:57,317 - INFO - Created 12 records
+2026-12-01 13:59:57,479 - INFO - Successfully reprojected: wards.gpkg
+2026-12-01 13:59:57,574 - INFO - Batch reprojection completed.
