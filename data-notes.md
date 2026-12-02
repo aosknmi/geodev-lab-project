@@ -57,3 +57,93 @@
 - **POSITIONAL ACCURACY:** Compare road alignment with recent satellite imagery or another reliable reference to identify significant spatial offsets.
 - **ATTRIBUTE ACCURACY:** Check road classifications and other available attributes for missing or incorrect values, especially if the network will be used for travel-distance or travel-time analysis.
 - **FITNESS:** Suitable for displaying road context and potentially supporting network-based accessibility analysis. For a simple straight-line 5 km analysis, roads are contextual rather than essential to the distance calculation.
+
+## Additional Datasets
+
+### LGA Boundary Data
+
+- Source: [Nigeria - Subnational Administrative Boundaries](https://data.humdata.org/dataset/cod-ab-nga)
+- Publisher: Humanitarian Data Exchange (HDX)
+- Downloaded/Extracted: 09/09/2026
+- Study area: Oyo State
+- Geometry type: Polygon
+- Coverage: Local Government Area administrative boundaries within Oyo State.
+- Purpose: Used for LGA-level spatial analysis and healthcare accessibility assessment.
+
+### Ward Boundary Data
+
+- Source: [GRID3 Nigeria Geospatial Data](https://grid3.org/geospatial-data-nigeria)
+- Dataset: [GRID3 NGA Operational Wards v4.0](https://data.grid3.org/datasets/GRID3::grid3-nga-operational-wards-v4-0/about)
+- Publisher: GRID3
+- Downloaded: 02/12/2026
+- Study area: Nigeria / Oyo State
+- Geometry type: Polygon
+- Format: Shapefile / GeoPackage
+- Purpose: Used for ward-level spatial analysis and administrative boundary assessment.
+
+### Population Data
+
+- Source: [WorldPop](https://www.worldpop.org/)
+- Publisher: WorldPop, University of Southampton
+- Downloaded: 02/12/2026
+- Format: CSV
+- Data type: Tabular data
+- Geographic coverage: To be updated
+- Important attributes: To be identified from the CSV columns.
+- Purpose: Intended for population-related analysis and healthcare accessibility assessment.
+
+### Digital Elevation Model (DEM)
+
+- Source: [WorldPop](https://www.worldpop.org/)
+- Publisher: WorldPop
+- Downloaded: 02/12/2026
+- Format: GeoTIFF (.tif)
+- Data type: Raster
+- Geographic coverage: To be updated
+- CRS: To be verified.
+- Spatial resolution: To be verified.
+- Purpose: Intended for elevation and terrain-related geospatial analysis.
+
+### Satellite Raster Data
+
+- Source: GeoDev Lab Africa Teaching Data
+- Provider: GeoDev Lab Africa
+- Format: GeoTIFF (.tif)
+- Data type: Raster
+- Bands used: Band 4 and Band 5
+- Geographic coverage: To be verified.
+- CRS: To be verified.
+- Spatial resolution: To be verified.
+- Processing: Raster inspection, band identification and band-based calculations.
+- Purpose: Used for practical exercises involving satellite imagery and raster data processing.
+
+## Additional CSV Datasets
+
+### oyo_state_health_facilities.csv
+
+- Source: Exported from my Oyo State healthcare accessibility project.
+- Format: CSV
+- Data type: Tabular data
+- Description: Contains health facility records extracted and processed during the project.
+- Important attributes: To be identified from the CSV columns.
+- Purpose: Used for Python-based data inspection, cleaning and analysis with Pandas.
+
+### wards.csv
+
+- Source: GeoDev Lab Africa Teaching Data
+- Provider: GeoDev Lab Africa
+- Format: CSV
+- Data type: Tabular data
+- Description: Ward-level tabular dataset provided for practical exercises.
+- Important attributes: To be identified from the CSV columns.
+- Purpose: Used for tabular data processing, area conversion, classification and analysis using Python and Pandas.
+
+## Additional Data Management Notes
+
+The datasets used in this project come from different sources and serve different purposes:
+
+- External datasets: Downloaded from HDX, GRID3, HOTOSM and WorldPop.
+- Teaching datasets: Provided through GeoDev Lab Africa practical exercises.
+- Project-generated datasets: Exported from personal GIS analysis workflows.
+
+New datasets, metadata, processing activities and derived outputs will be documented as the project progresses.

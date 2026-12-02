@@ -1,81 +1,118 @@
-Week 14: Healthcare Accessibility Analysis Pipeline
 
-What this folder contains
+# Week 14: Healthcare Accessibility Analysis Pipeline
+
+## 1. Project Overview
 
 This folder contains my Week 14 Python pipeline project for analysing healthcare accessibility across the 33 Local Government Areas (LGAs) in Oyo State, Nigeria.
 
 The project combines GeoPandas, Rasterio, NumPy and other Python tools to automate the processing and analysis of health facility locations, administrative boundaries, population data and elevation data.
 
-Pipeline files
+The objective is to develop a reusable and automated geospatial workflow that calculates healthcare accessibility indicators and identifies areas with limited spatial coverage.
 
-my_pipeline.py: The main pipeline script. It automates data discovery, loading, preparation, analysis, validation and export of the healthcare accessibility results.
+## 2. Project Structure and Pipeline Files
 
-my_ward_tools.py: Contains reusable functions for loading and validating spatial datasets, reprojecting layers, standardising LGA names, counting facilities, calculating nearest distances, analysing coverage gaps and extracting mean elevation from raster data.
+The pipeline consists of two main Python scripts:
 
-Input datasets
+| File | Description |
+|---|---|
+| `my_pipeline.py` | Main pipeline script. Automates data discovery, loading, preparation, analysis, validation and export of healthcare accessibility results. |
+| `my_ward_tools.py` | Contains reusable functions for loading and validating spatial datasets, reprojecting layers, standardising LGA names, counting facilities, calculating nearest distances, analysing coverage gaps and extracting mean elevation from raster data. |
+
+## 3. Input Datasets
 
 The pipeline uses the following datasets:
 
-- "Oyo_LGA_Boundaries.gpkg": Oyo State LGA boundaries.
-- "Oyo_State_Shp.gpkg": Oyo State administrative boundary.
-- "GRID3_NGA_health_facility_v3_0.gpkg": GRID3 Nigeria health facility locations.
-- "lga_pop_total_scaled.csv": LGA-level population estimates.
-- "oyo_dem.tif": Digital Elevation Model covering Oyo State.
+| Dataset | Description | Format |
+|---|---|---|
+| `Oyo_LGA_Boundaries.gpkg` | Oyo State LGA boundaries. | GeoPackage |
+| `Oyo_State_Shp.gpkg` | Oyo State administrative boundary. | GeoPackage |
+| `GRID3_NGA_health_facility_v3_0.gpkg` | GRID3 Nigeria health facility locations. | GeoPackage |
+| `lga_pop_total_scaled.csv` | LGA-level population estimates. | CSV |
+| `oyo_dem.tif` | Digital Elevation Model covering Oyo State. | GeoTIFF |
 
-Analysis indicators
+These datasets provide the administrative, healthcare, demographic and elevation information required for the analysis.
 
-The pipeline calculates six indicators for each LGA:
+## 4. Analysis Indicators
 
-1. Facility count: Number of mapped healthcare facilities within each LGA.
-2. Population: Estimated population of each LGA.
-3. People per facility: Population divided by the number of healthcare facilities.
-4. Nearest facility distance: Distance from each LGA representative point to its nearest healthcare facility, measured in kilometres.
-5. Percentage of area beyond 2 km: Percentage of each LGA's land area outside the combined 2 km healthcare facility buffers.
-6. Mean elevation: Average elevation within each LGA, extracted from the DEM.
+The pipeline calculates six indicators for each of the 33 LGAs.
 
-Pipeline workflow
+1. **Facility Count:** Number of mapped healthcare facilities within each LGA.
 
-The pipeline is organised into five main stages:
+2. **Population:** Estimated population of each LGA.
 
-Stage 1: Loading Data
+3. **People per Facility:** Population divided by the number of healthcare facilities.
 
-Automatically locates the raw data directory and loads the required vector, tabular and raster datasets.
+4. **Nearest Facility Distance:** Distance from each LGA representative point to its nearest healthcare facility, measured in kilometres.
 
-Stage 2: Preparing Data
+5. **Percentage of Area Beyond 2 km:** Percentage of each LGA's land area outside the combined 2 km healthcare facility buffers.
 
-Checks the input datasets, removes records with missing or empty facility geometries, standardises LGA names, filters the data to Oyo State and reprojects the spatial layers to EPSG:32631.
+6. **Mean Elevation:** Average elevation within each LGA, extracted from the Digital Elevation Model (DEM).
 
-Stage 3: Analysing Data
+## 5. Pipeline Workflow
 
-Calculates facility counts, population-based indicators, nearest facility distances, 2 km coverage gaps and mean elevation.
+The pipeline is organised into five main stages.
 
-Stage 4: Checking Results
+### Stage 1: Loading Data
 
-Performs validation checks on the processed data and calculated indicators to identify potential issues.
+- Automatically locates the raw data directory.
+- Loads the required vector, tabular and raster datasets.
+- Reads administrative boundaries, health facility locations, population estimates and elevation data.
 
-Stage 5: Exporting Results
+### Stage 2: Preparing Data
 
-Exports the final spatial layer, indicator table and facility count chart.
+- Checks the input datasets.
+- Removes records with missing or empty health facility geometries.
+- Standardises LGA names.
+- Filters the data to Oyo State.
+- Reprojects the spatial layers to EPSG:32631.
 
-Outputs
+### Stage 3: Analysing Data
 
-The pipeline generates the following outputs in the "outputs" folder:
+- Calculates health facility counts for each LGA.
+- Calculates population-based indicators.
+- Determines nearest healthcare facility distances.
+- Calculates 2 km healthcare coverage gaps.
+- Extracts mean elevation from the DEM.
 
-- "oyo_healthcare_accessibility.gpkg": GeoPackage containing the LGA boundaries and calculated accessibility indicators.
-- "lga_accessibility_indicators.csv": CSV table containing the calculated indicators for each LGA.
-- "healthcare_facility_count.png": Chart showing the distribution of healthcare facilities across the LGAs.
+### Stage 4: Checking Results
 
-How to run it
+- Performs validation checks on the processed data.
+- Checks the calculated indicators for potential issues.
+- Identifies possible data inconsistencies.
 
-From the repository root, run the pipeline using:
+### Stage 5: Exporting Results
 
+- Exports the final spatial analysis layer.
+- Exports the calculated indicator table.
+- Generates a healthcare facility distribution chart.
+
+## 6. Project Outputs
+
+The pipeline generates the following outputs in the `outputs` folder:
+
+| Output File | Description | Format |
+|---|---|---|
+| `oyo_healthcare_accessibility.gpkg` | Contains LGA boundaries and calculated healthcare accessibility indicators. | GeoPackage |
+| `lga_accessibility_indicators.csv` | Contains the calculated indicators for each LGA. | CSV |
+| `healthcare_facility_count.png` | Chart showing the distribution of healthcare facilities across the LGAs. | PNG |
+
+These outputs can be used for further spatial analysis, data visualisation and reporting.
+
+## 7. How to Run the Pipeline
+
+From the repository root directory, execute the following command:
+
+```bash
 uv run month-03/week-14/my_pipeline.py
+```
 
-The script automatically searches for the directory containing the required input datasets. The five input files must be available together in the same raw data directory.
+The script automatically searches for the directory containing the required input datasets.
 
-After successful execution, the generated results will be saved in the "outputs" folder.
+The five input files must be available together in the same raw data directory.
 
-What I found
+After successful execution, the generated results will be saved in the `outputs` folder.
+
+## 8. What I Found
 
 I developed a reusable Python pipeline to automate healthcare accessibility analysis in Oyo State.
 
@@ -83,38 +120,67 @@ The workflow brings together administrative boundaries, healthcare facility loca
 
 The pipeline also produces reusable spatial and tabular outputs, making the results easier to inspect, visualise and use in further analysis.
 
-What went wrong and how I fixed it
+## 9. Challenges Encountered and Solutions
 
-One challenge was locating the input datasets because the actual raw data directory was different from the expected folder path. I improved the pipeline by adding an automatic directory discovery function that searches for the required input files.
+### 9.1 Input Data Directory Location
 
-Another issue occurred when importing NumPy because a project file named "inspect.py" conflicted with Python's built-in "inspect" module. I resolved this by renaming the file to "data_inspection.py".
+**Problem:** The actual raw data directory was different from the expected folder path, causing issues when locating the input datasets.
 
-I also encountered missing geometries in the health facility dataset. I updated the data-loading function to identify and remove records with missing or empty geometries while issuing a warning.
+**Solution:** Improved the pipeline by implementing an automatic directory discovery function that searches for the required input files.
 
-LGA names also needed standardisation to ensure that the boundary, population and facility datasets could be matched correctly. I implemented a name-cleaning function to handle differences in formatting and spelling.
+### 9.2 Missing Geometries
 
-Methodological limitations
+**Problem:** Some records in the health facility dataset contained missing or empty geometries.
 
-The analysis uses straight-line distances rather than actual road-network travel distances. It also assumes that mapped healthcare facilities are available and does not account for facility capacity, staffing, service quality or operational status.
+**Solution:** Updated the data-loading function to identify and remove records with missing or empty geometries while issuing a warning.
 
-The nearest facility distance is measured from an LGA representative point, not from the location of every resident.
+### 9.3 Inconsistent LGA Names
 
-The 2 km buffer analysis measures the percentage of land area outside facility coverage zones. It is not a population-based accessibility measure, and the 2 km threshold is an analytical assumption rather than a universal healthcare accessibility standard.
+**Problem:** LGA names differed in formatting and spelling across the boundary, population and health facility datasets, making it difficult to match records correctly.
 
-Mean elevation provides terrain context but does not directly measure healthcare accessibility.
+**Solution:** Implemented a name-standardisation function to clean and harmonise LGA names across datasets.
 
-Note: The original project question focuses on communities located more than 5 km from the nearest health facility. The current Week 14 pipeline uses a 2 km buffer for its area-based coverage-gap indicator. Further analysis would be required to align this indicator with the original 5 km research question.
+## 10. Methodological Limitations
 
-What I learned
+The analysis has some methodological limitations that should be considered when interpreting the results.
 
-- How to organise a geospatial project into reusable Python modules.
-- How to build a multi-stage Python pipeline.
-- How to automatically locate and load input datasets.
-- How to validate spatial data and handle missing geometries.
-- How to standardise administrative names across different datasets.
-- How to use GeoPandas for spatial joins, distance calculations and buffer analysis.
-- How to use Rasterio to extract elevation statistics from raster data.
-- How to combine vector, raster and tabular datasets in one workflow.
-- How to perform quality checks on calculated indicators.
-- How to export spatial analysis results into GeoPackage, CSV and PNG formats.
-- How to build a repeatable, one-command geospatial analysis workflow.
+- The analysis uses straight-line distances rather than actual road-network travel distances.
+- It assumes that mapped healthcare facilities are available and does not account for facility capacity, staffing, service quality or operational status.
+- The nearest facility distance is measured from an LGA representative point, not from the location of every resident.
+- The 2 km buffer analysis measures the percentage of land area outside facility coverage zones. It is not a population-based accessibility measure.
+- The 2 km threshold is an analytical assumption rather than a universal healthcare accessibility standard.
+- Mean elevation provides terrain context but does not directly measure healthcare accessibility.
+
+### Relationship with the Original Project Question
+
+The original project question focuses on identifying communities located more than 5 km from the nearest health facility.
+
+However, the current Week 14 pipeline uses a 2 km buffer for its area-based coverage-gap indicator.
+
+Further analysis would be required to align this indicator with the original 5 km research question.
+
+## 11. Key Lessons and Skills Acquired
+
+Through this project, I developed practical experience in:
+
+- Organising geospatial projects into reusable Python modules.
+- Building multi-stage Python pipelines.
+- Automatically locating and loading input datasets.
+- Validating spatial data and handling missing geometries.
+- Standardising administrative names across different datasets.
+- Using GeoPandas for spatial joins, distance calculations and buffer analysis.
+- Using Rasterio to extract elevation statistics from raster data.
+- Combining vector, raster and tabular datasets in one workflow.
+- Performing quality checks on calculated indicators.
+- Exporting spatial analysis results into GeoPackage, CSV and PNG formats.
+- Building a repeatable, one-command geospatial analysis workflow.
+
+## 12. Conclusion
+
+Week 14 provided practical experience in developing an automated geospatial data processing and analysis pipeline using Python.
+
+By integrating GeoPandas, Rasterio, NumPy and other geospatial tools, I was able to create a reusable workflow for analysing healthcare accessibility across the 33 LGAs of Oyo State.
+
+This project strengthened my understanding of geospatial automation, spatial data validation, raster analysis, data integration and reproducible workflows.
+
+The pipeline also provides a foundation for further improvements, including road-network-based accessibility analysis and more detailed population-level coverage assessments.
