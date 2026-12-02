@@ -1,0 +1,34 @@
+adm2_name,adm2_name1,adm2_name2,adm2_name3,adm2_pcode,adm1_name,adm1_name1,adm1_name2,adm1_name3,adm1_pcode,adm0_name,adm0_name1,adm0_name2,adm0_name3,adm0_pcode,valid_on,valid_to,area_sqkm,version,lang,lang1,lang2,lang3,adm2_ref_n,sendist_en,sendistpco,center_lat,center_lon,lga_name_clean,population,area_km2,facility_count,people_per_facility,nearest_facility_km,pct_area_beyond_2km,mean_elevation_m
+Afijio,,,,NG031001,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,331.14854671,v01,en,,,,Afijio,Oyo Central,NG03101,7.74917117,3.85701186,afijio,129017.5069,330.96,60,2150.29,0.58,32.41,15.41
+Akinyele,,,,NG031002,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,596.67756633,v01,en,,,,Akinyele,Oyo Central,NG03101,7.56853196,3.89041824,akinyele,546350.1043,596.35,125,4370.8,0.57,27.06,18.78
+Atiba,,,,NG031003,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1810.22447767,v01,en,,,,Atiba,Oyo Central,NG03101,8.22743172,3.86733246,atiba,130441.0231,1809.22,66,1976.38,6.43,89.9,11.14
+Atigbo,,,,NG031004,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,2884.68181663,v01,en,,,,Atigbo,Oyo North,NG03102,8.40590333,3.24728814,atisbo,108351.3841,2882.51,49,2211.25,0.3,90.08,4.29
+Egbeda,,,,NG031005,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,258.45436204,v01,en,,,,Egbeda,Oyo Central,NG03101,7.41118323,4.04376956,egbeda,651203.0062,258.34,141,4618.46,1.79,21.68,35.64
+Ibadan North,,,,NG031006,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,38.94356852,v01,en,,,,Ibadan North,Oyo South,NG03103,7.4182404,3.90615484,ibadan north,295838.6676,38.92,106,2790.93,0.41,0.0,74.13
+Ibadan North East,,,,NG031007,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,13.22992245,v01,en,,,,Ibadan North East,Oyo South,NG03103,7.39688971,3.93072647,ibadan north east,260565.3317,13.22,88,2960.97,0.27,0.0,93.27
+Ibadan North West,,,,NG031008,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,11.4421433,v01,en,,,,Ibadan North West,Oyo South,NG03103,7.40268185,3.87263132,ibadan north west,183416.7945,11.44,50,3668.34,0.3,0.0,68.46
+Ibadan South East,,,,NG031009,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,14.03543403,v01,en,,,,Ibadan South East,Oyo South,NG03103,7.35706411,3.90548292,ibadan south east,194538.8457,14.03,57,3412.96,0.28,0.0,93.88
+Ibadan South West,,,,NG031010,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,48.16491134,v01,en,,,,Ibadan South West,Oyo South,NG03103,7.37356198,3.85606821,ibadan south west,210449.2072,48.14,136,1547.42,0.28,0.0,73.48
+Ibarapa Central,,,,NG031011,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,683.60562511,v01,en,,,,Ibarapa Central,Oyo South,NG03103,7.45490207,3.23401203,ibarapa central,113369.7775,683.07,39,2906.92,4.11,78.73,8.24
+Ibarapa East,,,,NG031012,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,752.5488134,v01,en,,,,Ibarapa East,Oyo South,NG03103,7.58798977,3.46055158,ibarapa east,99642.97737,752.0,48,2075.9,1.29,70.82,9.24
+Ibarapa North,,,,NG031013,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,962.74890392,v01,en,,,,Ibarapa North,Oyo South,NG03103,7.67452048,3.15578851,ibarapa north,83844.02481,961.99,30,2794.8,1.81,83.43,5.85
+Ido,,,,NG031014,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,865.83824465,v01,en,,,,Ido,Oyo South,NG03103,7.51405304,3.70550754,ido,900723.6989,865.28,80,11259.05,1.83,59.8,21.14
+Irepo,,,,NG031015,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,978.72257182,v01,en,,,,Irepo,Oyo North,NG03102,9.0246082,3.88495153,irepo,95767.38552,978.2,36,2660.21,5.12,86.45,6.4
+Iseyin,,,,NG031016,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1812.98248557,v01,en,,,,Iseyin,Oyo North,NG03102,8.00415325,3.59815763,iseyin,316240.8381,1811.71,93,3400.44,0.35,84.92,8.52
+Itesiwaju,,,,NG031017,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1540.18296613,v01,en,,,,Itesiwaju,Oyo North,NG03102,8.20840739,3.48528895,itesiwaju,149545.2454,1539.02,27,5538.71,2.33,87.63,4.55
+Iwajowa,,,,NG031018,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,2387.44768702,v01,en,,,,Iwajowa,Oyo North,NG03102,7.98612283,2.98693161,iwajowa,104129.3148,2385.56,47,2215.52,4.8,89.31,3.7
+Kajola,,,,NG031019,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,604.27382695,v01,en,,,,Kajola,Oyo North,NG03102,8.02853251,3.35859431,kajola,133290.656,603.81,50,2665.81,0.21,75.04,7.29
+Lagelu,,,,NG031020,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,272.79553236,v01,en,,,,Lagelu,Oyo Central,NG03101,7.51317497,4.07412051,lagelu,678229.5847,272.67,73,9290.82,1.38,17.11,24.45
+Ogbomosho North,,,,NG031021,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,91.12273393,v01,en,,,,Ogbomosho North,Oyo North,NG03102,8.15030796,4.24920177,ogbomosho north,583026.9905,91.09,82,7110.09,0.31,9.38,35.78
+Ogbomosho South,,,,NG031022,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,28.98940671,v01,en,,,,Ogbomosho South,Oyo North,NG03102,8.108243,4.19991496,ogbomosho south,173272.1118,28.98,45,3850.49,0.41,2.94,36.68
+Ogo Oluwa,,,,NG031023,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,375.03068311,v01,en,,,,Ogo Oluwa,Oyo Central,NG03101,7.97521067,4.19382543,ogo oluwa,112531.9788,374.89,53,2123.24,1.14,33.54,10.32
+Olorunsogo,,,,NG031024,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1057.64546343,v01,en,,,,Olorunsogo,Oyo North,NG03102,8.79578956,4.05648503,olorunsogo,92098.31451,1057.17,49,1879.56,1.61,87.02,6.66
+Oluyole,,,,NG031025,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,667.95285471,v01,en,,,,Oluyole,Oyo Central,NG03101,7.21715789,3.87966946,oluyole,737158.6588,667.57,123,5993.16,0.96,50.43,27.36
+Ona-Ara,,,,NG031026,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,332.3762988,v01,en,,,,Ona-Ara,Oyo Central,NG03101,7.25286711,4.0538657,ona ara,482737.1799,332.22,125,3861.9,3.11,42.42,25.91
+Orelope,,,,NG031027,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,911.69004186,v01,en,,,,Orelope,Oyo North,NG03102,8.79413474,3.80192276,orelope,105286.9024,911.14,29,3630.58,4.3,87.76,6.64
+Ori Ire,,,,NG031028,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,2033.69173352,v01,en,,,,Ori Ire,Oyo North,NG03102,8.31221083,4.18855172,ori ire,236847.9915,2032.89,69,3432.58,2.38,73.42,5.51
+Oyo East,,,,NG031029,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,357.3410817,v01,en,,,,Oyo East,Oyo Central,NG03101,7.82793602,4.03344187,oyo east,143850.1404,357.17,66,2179.55,1.82,39.67,14.04
+Oyo West,,,,NG031030,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,595.66507979,v01,en,,,,Oyo West,Oyo Central,NG03101,7.87760815,3.8247789,oyo west,333852.5582,595.3,67,4982.87,3.99,63.85,15.01
+Saki East,,,,NG031031,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1367.6659379,v01,en,,,,Saki East,Oyo North,NG03102,8.70661368,3.63673049,saki east,81717.81863,1366.74,52,1571.5,4.32,84.0,5.07
+Saki West,,,,NG031032,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1879.4688213,v01,en,,,,Saki West,Oyo North,NG03102,8.64507231,3.21648897,saki west,350561.6861,1878.0,126,2782.24,0.91,86.35,6.34
+Surulere,,,,NG031033,Oyo,,,,NG031,Nigeria,,,,NG,2019-04-17,,1036.63000884,v01,en,,,,Surulere,Oyo Central,NG03101,8.08843233,4.39842143,surulere,170319.0685,1036.41,80,2128.99,1.0,50.56,7.69
